@@ -1,5 +1,5 @@
 elements:
-  - selector: '[data-cell-id="mGTp9JkicDpx83ulRg7K-36"] path'
+  - selector: 'path'
     style:
-      stroke: '#5794F2 !important'
-      stroke-width: 4 !important
+      stroke: '#F2495C !important'
+      stroke-width: 6 !important
